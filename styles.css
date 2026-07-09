@@ -42,7 +42,7 @@ body {
 
 .content-wrap {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   width: min(1180px, calc(100% - 80px));
   margin: 0 auto;
   padding: 84px 0 150px;
@@ -78,7 +78,7 @@ body {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: clamp(58px, 6.2vw, 94px);
+  font-size: clamp(56px, 6.2vw, 94px);
   line-height: 0.98;
   letter-spacing: -0.04em;
 }
@@ -223,11 +223,12 @@ body {
   background-image:
     linear-gradient(90deg, rgba(255,255,255,0.94) 0%, rgba(255,255,255,0.72) 28%, rgba(255,255,255,0.12) 58%, rgba(255,255,255,0) 100%),
     linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0) 34%),
-    url("assets/hero-paraglider.png");
+    url("assets/hero-desktop.webp");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
 }
+
 
 .footer {
   position: relative;
@@ -269,8 +270,8 @@ body {
 @media (max-width: 920px) {
   .content-wrap {
     width: min(100% - 48px, 720px);
-    padding-top: 54px;
-    padding-bottom: 110px;
+    padding-top: 64px;
+    padding-bottom: 120px;
   }
 
   .brand-header {
@@ -286,7 +287,6 @@ body {
   }
 
   .hero-image {
-    background-position: 62% center;
     opacity: 0.9;
   }
 
@@ -309,8 +309,9 @@ body {
     margin-bottom: 82px;
   }
 
+  /* Logo intentionally not reduced on mobile */
   .logo {
-    width: 158px;
+    width: 178px;
   }
 
   .hero-copy {
@@ -323,7 +324,8 @@ body {
   }
 
   .headline {
-    font-size: clamp(48px, 14vw, 66px);
+    font-size: clamp(44px, 12.5vw, 60px);
+    line-height: 0.96;
     letter-spacing: -0.05em;
   }
 
@@ -369,13 +371,18 @@ body {
   }
 
   .enquiry {
-    margin-bottom: 220px;
+    margin-bottom: 90px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding: 18px 16px;
+    border-radius: 18px;
   }
 
   .hero-image {
     background-image:
-      linear-gradient(180deg, rgba(255,255,255,0.94) 0%, rgba(255,255,255,0.88) 40%, rgba(255,255,255,0.2) 68%, rgba(255,255,255,0) 100%),
-      url("assets/hero-paraglider.png");
+      linear-gradient(180deg, rgba(255,255,255,0.94) 0%, rgba(255,255,255,0.86) 42%, rgba(255,255,255,0.22) 68%, rgba(255,255,255,0) 100%),
+      url("assets/hero-mobile.webp");
     background-size: cover;
     background-position: 62% bottom;
   }
